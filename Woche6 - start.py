@@ -65,7 +65,6 @@ class Enemy:
 
 
 # TODO 2: Create RandomEnemy(Enemy) with random vx and vy
-# CHALLENGE 3: Make sure vx and vy are not both 0
 class RandomEnemy(Enemy):
     def __init__(self):
         pass
